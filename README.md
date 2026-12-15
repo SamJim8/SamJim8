@@ -10,24 +10,25 @@ a necesidades reales.
 
 ### Restaurant POS
 
-Aplicación web para apoyar la operación de salón en restaurantes,
-facilitando la gestión de mesas, comandas y atención al cliente.
+Aplicación web para la gestión de mesas, comandas y operaciones
+de salón en restaurantes, desde la toma del pedido hasta la
+liberación de la mesa.
 
-**Stack:** React · TypeScript · Vite
+**Stack:** React · TypeScript · Vite · Supabase · PostgreSQL
 
-**[Acceder a la aplicación ↗](https://samjim8.github.io/RestaurantPOS/)**
-| [Repositorio](https://github.com/SamJim8/RestaurantPOS)
+[**Acceder a la aplicación ↗**](https://samjim8.github.io/RestaurantPOS/) | [Repositorio](https://github.com/SamJim8/RestaurantPOS)
 
 ### K-Zona Grill & Mar
 
-Sitio web desarrollado para un restaurante, enfocado en fortalecer
-su presencia digital y simplificar el proceso de consulta y pedido.
+Sitio web comercial para un restaurante. Incluye catálogo de
+productos, menú diario, carrito de compras, envío de pedidos
+mediante WhatsApp y ubicación del establecimiento.
 
-Incluye catálogo de productos, menú diario, carrito de compra
-y generación de pedidos mediante WhatsApp.
+**Stack:** HTML5 · CSS3 · JavaScript
 
-**[Visitar sitio web ↗](https://k-zona.com/)**
-| [Repositorio](https://github.com/SamJim8/Restaurante-K-zona-Grill-Mar)
+**Integraciones:** Google Sheets · WhatsApp Web · Google Maps
+
+[**Visitar sitio web ↗**](https://k-zona.com/) | [Repositorio](https://github.com/SamJim8/Restaurante-K-zona-Grill-Mar)
 
 ## Áreas de interés
 
